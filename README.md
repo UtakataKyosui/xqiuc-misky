@@ -42,6 +42,7 @@ cargo run -- migrate --force   # データベースがなければ作成して�
 
 ## ドキュメント
 
+- [開発環境（Nix、OpenSpec、AEL）](docs/development.md)
 - [導入済みのAgent Skill](docs/skills.md)
 - [TLA+による形式検証](verification/README.md)
 
