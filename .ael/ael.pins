@@ -1,0 +1,27 @@
+{
+  "entities": {
+    "component.server": {
+      "signatures": {
+        "crate::app::configure": {
+          "file": "src/app.rs",
+          "signature_hash": "3825b30ac120e84cf6098cbf3de0f88e0a61b256cfa4dc471a3c93a3d62cd4f0"
+        }
+      }
+    },
+    "operation.server::show_welcome": {
+      "signatures": {
+        "crate::http::handlers::welcome::show": {
+          "file": "src/http/handlers/welcome.rs",
+          "signature_hash": "80ef7b212fbdc7b07a39dff2c5d0163f0d5aca05a6fd7b4dfee617ff3bb9acb9"
+        }
+      },
+      "verifier_symbols": {
+        "tests::welcome::the_welcome_page_renders": {
+          "file": "tests/welcome.rs",
+          "signature_hash": "775179766ee054c008d0d0a26551e0d75c15dd1ec18883cbd5de9fcd574fe55d",
+          "body_hash": "dbd78bd3cd1455b20c27a29efafd50c325eac677d4fac6147e583c6d67c4fd5c"
+        }
+      }
+    }
+  }
+}
