@@ -1,0 +1,37 @@
+{
+  "skills": {
+    "beautiful-article": {
+      "commit": "bd5d426380cf7cded41104f271a819be55c6068b",
+      "computedHash": "f35e7327a335a7301b9ab0981a18bb8502a9eefe8e704c99d420a8f83d4fe727",
+      "ref": "bd5d426380cf7cded41104f271a819be55c6068b",
+      "skillPath": "skills/beautiful-article/SKILL.md",
+      "source": "ConardLi/garden-skills",
+      "sourceType": "github"
+    },
+    "beautiful-mermaid": {
+      "commit": "9b0e00ad1b941165e2506545bbfddafa34cf2cb8",
+      "computedHash": "b7e9c24ed5f7e883d78fb82d36416e4f0bb89642efb60a18a6aadb91c59aaec6",
+      "ref": "9b0e00ad1b941165e2506545bbfddafa34cf2cb8",
+      "skillPath": "skills/beautiful-mermaid/SKILL.md",
+      "source": "intellectronica/agent-skills",
+      "sourceType": "github"
+    },
+    "rust-best-practices": {
+      "commit": "355776404b0a115df476401f86e3cbe2bc9cd15d",
+      "computedHash": "98f6198b1bc00ccd4d81bfee80c496b43d4dbea4b4ce0635aa539b4351d103bb",
+      "ref": "355776404b0a115df476401f86e3cbe2bc9cd15d",
+      "skillPath": "skills/rust-best-practices/SKILL.md",
+      "source": "morganlinton/BeautifulRust",
+      "sourceType": "github"
+    },
+    "rust-review": {
+      "commit": "355776404b0a115df476401f86e3cbe2bc9cd15d",
+      "computedHash": "cfdcb4748dcfa700a8007cc52469cc8bf879dadbc020799fe05d13262dd62ec3",
+      "ref": "355776404b0a115df476401f86e3cbe2bc9cd15d",
+      "skillPath": "skills/rust-review/SKILL.md",
+      "source": "morganlinton/BeautifulRust",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
