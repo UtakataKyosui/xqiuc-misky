@@ -11,7 +11,12 @@
         "ssr": "node bootstrap/ssr/app.js",
         "types:check": "tsc --noEmit",
         "check": "vp check",
-        "check:fix": "vp check --fix"
+        "check:fix": "vp check --fix",
+        "rust:fmt": "cargo fmt --check",
+        "rust:lint": "cargo clippy --all-targets -- -D warnings",
+        "rust:test": "cargo test",
+        "rust:check": "npm run rust:fmt && npm run rust:lint && npm run rust:test",
+        "check:all": "npm run types:check && npm run check && npm run rust:check"
     },
     "dependencies": {
         "@inertiajs/react": "^3.11.0",
