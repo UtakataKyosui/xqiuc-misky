@@ -1,0 +1,20 @@
+{
+    "name": "xqiuc-misky-verification",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "verify:ts": "tla models/inbox.tla.ts",
+        "verify:react": "react-tla check --only l5/library-contracts/SelectorStore.alt.cfg",
+        "verify": "npm run verify:ts && npm run verify:react"
+    },
+    "devDependencies": {
+        "@0no-co/react-tla": "0.0.1",
+        "react": "19.3.1",
+        "react-dom": "19.3.1",
+        "tla": "0.0.24",
+        "typescript": "^6.0.3"
+    },
+    "engines": {
+        "node": ">=22"
+    }
+}

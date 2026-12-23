@@ -1,0 +1,27 @@
+schema: spec-driven
+
+context: |
+  Language: Japanese
+  All artifacts must be written in Japanese.
+  Keep OpenSpec structural headings and SHALL/MUST keywords in English.
+
+  ## プロジェクト
+  - xqiuc-misky は、XQ（misskey-dev が提案する、ActivityPub の Protocol Buffers 版）を実装した SNS を作る公開リポジトリ
+  - XQ の仕様: https://github.com/misskey-dev/xq
+  - 背景: https://github.com/misskey-dev/misskey/issues/11078
+
+  ## 技術スタック
+  - 開発言語は Rust と TypeScript に固定する。性能上必要な場合だけ、WebAssembly でモジュール化してよい
+  - バックエンド: Laravel for Rust（crate `laravel-rust` 0.5 系、Rust 1.99 以上）、PostgreSQL
+  - UI: Inertia + React + TypeScript + Vite Plus
+
+  ## 実装順
+  1. 単一サーバーでのメッセージ送受信を Protocol Buffers で動かす（最小構成）
+  2. React の UI
+  3. Tauri のネイティブクライアント（より良い選択肢があれば変更可）
+
+  ## 進め方
+  - Lint / Format / 型検査は必須。ローカルでは `npm run check:all` を実行する
+  - CI は PR 作成時に必要な分だけ実行する。確認はできるだけローカルで済ませる
+  - コードとの対応を機械的に検査するアーキテクチャの契約は `.ael/` に置く。契約が変わる変更では、tasks に `.ael/` の更新を含める
+skillsScope: project
