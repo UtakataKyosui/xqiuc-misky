@@ -38,7 +38,12 @@ cargo run -- migrate --force   # データベースがなければ作成して�
 | `npm run rust:check` | 下の3つを順に実行 |
 | `npm run rust:fmt` | `cargo fmt --check` |
 | `npm run rust:lint` | `cargo clippy --all-targets -- -D warnings` |
-| `npm run rust:test` | `cargo test` |
+| `npm run rust:test` | `cargo test`（PostgreSQLの起動が必要） |
+
+## ドキュメント
+
+- [導入済みのAgent Skill](docs/skills.md)
+- [TLA+による形式検証](verification/README.md)
 
 ## ライセンス
 

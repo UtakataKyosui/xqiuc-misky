@@ -6,24 +6,24 @@ let seen = false;
 let stored = 0;
 
 export const send = () => {
-  if (attempts < 3) {
-    attempts += 1;
-    inFlight += 1;
-  }
+    if (attempts < 3) {
+        attempts += 1;
+        inFlight += 1;
+    }
 };
 
 export const lose = () => {
-  if (inFlight > 0) inFlight -= 1;
+    if (inFlight > 0) inFlight -= 1;
 };
 
 export const receive = () => {
-  if (inFlight > 0) {
-    inFlight -= 1;
-    if (!seen) {
-      seen = true;
-      stored += 1;
+    if (inFlight > 0) {
+        inFlight -= 1;
+        if (!seen) {
+            seen = true;
+            stored += 1;
+        }
     }
-  }
 };
 
 export const storedAtMostOnce = () => stored <= 1;

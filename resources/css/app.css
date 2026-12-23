@@ -5,6 +5,10 @@
 @source not '../../src';
 @source not '../../storage';
 @source not '../../target';
+@source not '../../.agents';
+@source not '../../.claude';
+@source not '../../docs';
+@source not '../../verification';
 
 @theme {
     --font-sans:
