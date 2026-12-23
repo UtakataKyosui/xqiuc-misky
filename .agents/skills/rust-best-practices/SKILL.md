@@ -499,9 +499,6 @@ Each is a condensed digest of one source.
 
 - `references/rust-api-guidelines.md` (https://rust-lang.github.io/api-guidelines/):
   designing a public API or crate; all 54 checklist items with conventions.
-- `references/effective-rust.md` (https://www.lurklurk.org/effective-rust/): choosing
-  between alternatives: generics vs `dyn`, `Result` vs panic, iterators vs loops,
-  borrow-checker tactics, dependencies, CI.
 - `references/rust-design-patterns.md` (https://rust-unofficial.github.io/patterns/):
   idioms, patterns, and anti-patterns with code.
 - `references/microsoft-rust-guidelines.md` (https://microsoft.github.io/rust-guidelines/):

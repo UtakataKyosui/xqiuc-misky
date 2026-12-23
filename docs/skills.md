@@ -33,8 +33,8 @@ MIT の全文は `docs/third-party-licenses/`、taste-skill の分はスキル�
 - `beautiful-article` は npm から `reacticle` の最新版を入れます。版は固定されません。
   記事の末尾にスキル名とリンクが入り、本文は中国語の指示で書かれています。雛形は Google Fonts を参照します。
 - `design-taste-frontend` は `.taste-skill/` に画像やレポートを書き出します。コミットしないでください。
-- `rust-best-practices` の `references/effective-rust.md` は、CC BY-NC-ND 4.0 の書籍を上流の作者が言い換えて要約したものです。
-  上流はこの要約を MIT としています。
+- `rust-best-practices` からは、CC BY-NC-ND 4.0 の書籍の要約である `effective-rust.md` と、その参照を外しています。
+  `skills-lock.json` から復元や更新をすると戻るため、コミット前にもう一度外してください。
 
 ## 復元と更新
 
