@@ -20,3 +20,8 @@
 Thumbs.db
 
 /.taste-skill/
+
+/.direnv/
+/.postgres/
+/result
+/result-*
